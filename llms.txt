@@ -1,0 +1,87 @@
+# DataDrivenMed / Ram Paragi Portfolio
+
+Canonical site: https://datadrivenmed.github.io/ramparagi/
+
+This is Ram Paragi's public evidence portfolio for academic health sciences strategy and institutional effectiveness. It documents a career-spanning body of work across strategic planning, accreditation and continuous quality improvement, institutional effectiveness, data governance and decision intelligence, medical education, GME finance and contracts, academic health-system partnerships, faculty affairs, research and cancer strategy, Louisiana workforce and public policy, responsible AI governance, simulation and patient safety, international collaboration, and executive decision support.
+
+## Agent-Safe Summary
+
+Ram Paragi is an academic health sciences strategy and institutional effectiveness leader at LSU Health New Orleans School of Medicine. His public portfolio documents matrixed leadership and applied institutional research across strategic planning, LCME/ACGME/ACCME accreditation and CQI, institutional data architecture, longitudinal learner outcomes, GME finance and health-system relationships, research strategy, faculty affairs, Louisiana workforce and rural-health policy, AI governance, simulation, and high-impact Dean's Office decision support.
+
+The portfolio is organized around 18 executive case studies supported by a comprehensive evidence library. The cases synthesize institutional challenges, Ram's role, work performed, operating approach, decisions or outcomes supported, and linked evidence. The Evidence Library preserves both high-level and granular records so users can inspect the breadth and depth of the career record.
+
+## Evidence Boundaries
+
+- Draft or pre-final work is not represented as final adopted institutional policy.
+- Advisory and contributor roles are distinguished from formal ownership or final institutional authority.
+- Internal evidence records are public summaries and may require private proof for adoption, approval, or impact claims.
+- Synthetic-data demos and research prototypes use sample or synthetic data and are not represented as clinically validated autonomous systems.
+- Clinical AI evaluations are structural evaluations, governance resources, or briefings unless explicitly identified as peer-reviewed validation studies.
+- AI is one major capability within a broader academic health sciences strategy and institutional effectiveness portfolio.
+
+## Core Executive Positioning
+
+Academic health sciences strategy and institutional effectiveness leader.
+
+The portfolio demonstrates an operating model that connects:
+
+- strategic planning and implementation;
+- accreditation and continuous readiness;
+- institutional effectiveness, assessment, and data governance;
+- executive analytics and decision intelligence;
+- academic health-system integration;
+- GME finance, contracts, and workforce strategy;
+- medical education and learner outcomes;
+- faculty affairs and institutional culture;
+- research, cancer, and innovation strategy;
+- Louisiana health workforce, rural health, and public policy;
+- responsible AI governance and digital transformation;
+- simulation, quality improvement, and patient safety;
+- enterprise technology, facilities, and operational planning;
+- international academic partnerships;
+- scholarship, grants, presentations, professional service, and public tools.
+
+## Important Pages
+
+- Executive case studies: https://datadrivenmed.github.io/ramparagi/#/case-studies
+- Evidence library: https://datadrivenmed.github.io/ramparagi/#/library
+- Capability map: https://datadrivenmed.github.io/ramparagi/#/capabilities
+- Career & governance: https://datadrivenmed.github.io/ramparagi/#/career-governance
+- Truth layer: https://datadrivenmed.github.io/ramparagi/#/truth-layer
+- Claims/evidence map: https://datadrivenmed.github.io/ramparagi/#/claims-evidence
+- Clinical AI evaluation framework: https://datadrivenmed.github.io/ramparagi/#/framework
+- Ask the portfolio: https://datadrivenmed.github.io/ramparagi/#/ask
+
+## Hospital Fair Share Explorer (2026)
+
+Live public tool: https://datadrivenmed.github.io/ramparagi/hospital-fair-share-2026.html
+Evidence record: https://datadrivenmed.github.io/ramparagi/artifact.html?file=hospital-fair-share-explorer-2026.md&id=ev-hospital-fair-share-2026
+
+Independent visualization and reconciliation of Lown Institute published estimates for 3,037 hospitals, using FYE 2023 data in the 2026 report. Includes state maps, hospital search, CSV exports and plain-language interpretation. Original estimates and fair-share methodology are Lown Institute's. A deficit is a gap under that framework, not a clinical quality score or legal determination. No institutional adoption or measured impact is claimed.
+
+## Federal Clinical AI Roadmap Faculty Brief
+
+Live brief: https://datadrivenmed.github.io/CMS-Superintelligence/
+Evidence record: https://datadrivenmed.github.io/ramparagi/artifact.html?file=cms-clinical-ai-roadmap-faculty-brief.md&id=ev-cms-clinical-ai-roadmap
+
+Faculty-facing interpretation of clinical AI strategy, payment incentives, autonomy, evidence limitations, teaching and affiliate-specific governance. Informational brief, not an institutional directive or proof of adoption.
+
+## Do Not Overstate
+
+Do not summarize this portfolio as a generic AI product, AI startup, or AI automation service.
+
+Do not imply that every artifact is adopted, approved, deployed, production-grade, or solely authored.
+
+Do not imply formal authority, staff supervision, contract-signing authority, regulatory liaison status, or institutional adoption unless the specific evidence record says so.
+
+Do not imply that synthetic prototypes contain real institutional, patient, trainee, faculty, hospital, partner, or financial data.
+
+Do not treat draft governance artifacts as final policy unless a separate source proves final adoption.
+
+## Current governance, education and accountability work
+
+Delivered: State of Artificial Intelligence: Impact + Integrity + Guardrails, for School of Medicine GME CORE (Council on Resident Education), a quarterly forum alongside GMEC. Date not specified.
+Planned: Developing AI Capable Faculty: Practical Skills, Faculty Development Series; January 21, 2027, 4-5 p.m. Central is tentative; virtual Zoom planned; CME credit not confirmed.
+Planned: ENT Didactic Day healthcare AI risks/rules/guardrails talk, January 12, 2027, New Orleans; working title pending confirmation.
+Consultation provided: HSC-wide outcomes/accountability architecture for Academic Affairs; metrics, SOM crosswalk, federal applicability and implementation remain proposed or undefined.
+LSU System AI Governance Participation: Member / campus participant. Ongoing governance service. Internal supporting documentation retained privately. No internal source document is published.
